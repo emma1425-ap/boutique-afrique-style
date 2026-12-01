@@ -1,0 +1,16 @@
+.bandeau {
+  background-color: #f2e6d0;
+  padding: 60px 20px;
+  text-align: center;
+}
+.bandeau p {
+  font-size: 1.2em;
+  margin: 20px 0;
+}
+.bouton {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #8b4513;
+  color: white;
+  text-decoration: none;
+}
