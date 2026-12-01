@@ -3,3 +3,7 @@
   padding: 60px 20px;
   text-align: center;
 }
+.bandeau p {
+  font-size: 1.2em;
+  margin: 20px 0;
+}
