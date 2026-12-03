@@ -1,0 +1,22 @@
+form {
+display: flex;
+flex-direction: column;
+max-width: 400px;
+gap: 8px;
+}
+input, textarea {
+padding: 8px;
+}
+button {
+padding: 10px;
+background-color: #8b4513;
+color: white;
+border: none;
+cursor: pointer;
+}
+.erreur {
+color: #b00020;
+}
+.succes {
+color: #2e7d32;
+}
