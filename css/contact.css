@@ -14,3 +14,9 @@ color: white;
 border: none;
 cursor: pointer;
 }
+.erreur {
+color: #b00020;
+}
+.succes {
+color: #2e7d32;
+}
