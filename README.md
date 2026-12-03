@@ -10,6 +10,8 @@ réalisé en HTML, CSS et JavaScript dans le cadre du TP Git et GitHub en équip
 | Cecilia | Mainteneuse + page d'accueil | index.html, css/accueil.css |
 | Jason | Page catalogue | catalogue.html, css/catalogue.css, js/catalogue.js |
 | Simo | Page contact | contact.html, css/contact.css, js/contact.js |
+| Romeo | Design global  | css/style.css |
+| Dawak | README | README.md |
 | Romeo | Design global et README | css/style.css, README.md |
 
 ## Liens
